@@ -1,7 +1,7 @@
 // alert(3+3)// we are using  node.js , not browser
-let name = "Ishant"
-let age = 18
-let isLoggedin = false
+let name = "Ishant" // string
+let age = 18 // number
+let isLoggedin = false // boolean
 // number => 2 to power 53
 // String => ""
 // boolean => True/False

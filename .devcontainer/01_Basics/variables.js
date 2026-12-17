@@ -4,7 +4,7 @@ let accountEmail = "ishantmogha@gmail.com" // use
 var accountPassward = "12345" // not use
 accountCity = "Jaipur"
 let accountState;
-// let accountEmail = "ishantdvkgbobl"  // we can't declare the thinks 
+// let accountEmail = "ishantdvkgbobl"  // we can't redeclare the thinks 
 // accountId  = 2 // not allowed
 /* 
 prefer not to use var
